@@ -25,5 +25,5 @@ Located at [Faculty of Pharmacy, Charles University](https://www.faf.cuni.cz/) i
 #### Open PhD position
 Open position at the doctoral program [Applied physics and mathematics in medicine and pharmacy](https://www.faf.cuni.cz/Study/Postgraduate/Programs/Applied-physics-and-mathematics/). The research topic is the determination of drug metabolism. The goal of this work is to improve high-throughput prediction of chemical reactions during drug metabolism. The methods will focus on machine learning and atomistic simulation. 
   * Requirements: diploma/master's degree in chemistry, pharmacy or related field
-  * Scholarship of 29000CZK/month (around 1200EUR/month)
+  * Scholarship of 34500CZK/month (around 1400EUR/month)
   * For application send your CV, a brief statement on your experience with computational methods and if available standardized test scores (Graduate Record Examinations or similar) to the email [available here](https://hruska-lab.github.io/assets/pdf/Hruska-CV.pdf)
